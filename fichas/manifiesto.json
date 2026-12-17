@@ -1,0 +1,234 @@
+{
+ "ppu": 174.00686706290176,
+ "ppuTablero": 116.00457804193451,
+ "piezas": {
+  "personaje-bota": {
+   "ancho": 135,
+   "alto": 169,
+   "px": 68,
+   "py": 175
+  },
+  "personaje-boton": {
+   "ancho": 188,
+   "alto": 169,
+   "px": 94,
+   "py": 175
+  },
+  "personaje-estrella": {
+   "ancho": 192,
+   "alto": 169,
+   "px": 96,
+   "py": 175
+  },
+  "personaje-guitarra": {
+   "ancho": 105,
+   "alto": 169,
+   "px": 52,
+   "py": 175
+  },
+  "personaje-nopal": {
+   "ancho": 171,
+   "alto": 169,
+   "px": 85,
+   "py": 175
+  },
+  "personaje-paleta": {
+   "ancho": 113,
+   "alto": 169,
+   "px": 57,
+   "py": 175
+  },
+  "personaje-sombrero": {
+   "ancho": 244,
+   "alto": 153,
+   "px": 122,
+   "py": 159
+  },
+  "personaje-trompo": {
+   "ancho": 188,
+   "alto": 169,
+   "px": 94,
+   "py": 175
+  },
+  "base-rosa": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-verde": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-ambar": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-azul": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-morado": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-turquesa": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-rojo": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "base-marfil": {
+   "ancho": 464,
+   "alto": 439,
+   "px": 233,
+   "py": 243
+  },
+  "dado-1": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-2": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-3": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-4": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-5": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-6": {
+   "ancho": 646,
+   "alto": 593,
+   "px": 319,
+   "py": 323
+  },
+  "dado-giro-0": {
+   "ancho": 870,
+   "alto": 858,
+   "px": 447,
+   "py": 453
+  },
+  "dado-giro-1": {
+   "ancho": 868,
+   "alto": 877,
+   "px": 425,
+   "py": 464
+  },
+  "dado-giro-2": {
+   "ancho": 903,
+   "alto": 838,
+   "px": 456,
+   "py": 451
+  },
+  "dado-giro-3": {
+   "ancho": 888,
+   "alto": 859,
+   "px": 441,
+   "py": 468
+  },
+  "dado-giro-4": {
+   "ancho": 895,
+   "alto": 861,
+   "px": 436,
+   "py": 466
+  },
+  "dado-giro-5": {
+   "ancho": 866,
+   "alto": 862,
+   "px": 444,
+   "py": 456
+  },
+  "cazuela-0": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-1": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-2": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-3": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-4": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-5": {
+   "ancho": 1079,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "cazuela-6": {
+   "ancho": 1083,
+   "alto": 965,
+   "px": 521,
+   "py": 507
+  },
+  "frijolito": {
+   "ancho": 162,
+   "alto": 141,
+   "px": 76,
+   "py": 76
+  },
+  "aro": {
+   "ancho": 214,
+   "alto": 188,
+   "px": 106,
+   "py": 97
+  },
+  "fantasma": {
+   "ancho": 104,
+   "alto": 90,
+   "px": 52,
+   "py": 46
+  }
+ }
+}
