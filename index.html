@@ -9,10 +9,14 @@
     <title>Dadivoso — tele</title>
     <!-- SDK del receptor web de Google Cast desde su dirección oficial (no se aloja aparte). -->
     <script src="//www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
-    <script type="module" crossorigin src="./assets/receptor-B5m-xMDi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/receptor-BE1lUJEG.css">
+    <script type="module" crossorigin src="./assets/receptor-CjYGqi4Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/receptor-B3vKHt9x.css">
   </head>
   <body>
     <div id="app"></div>
+    <!-- Con skipPlayersLoad, CAF toma este <audio> como su elemento de medios y deja en paz al vídeo de abajo. -->
+    <audio class="castMediaElement" hidden></audio>
+    <!-- Vídeo mudo en bucle: la tele no pone su protector mientras se reproduce (estilo en pantalla.css). -->
+    <video id="quieto" src="./quieto.mp4" muted loop playsinline autoplay aria-hidden="true"></video>
   </body>
 </html>
