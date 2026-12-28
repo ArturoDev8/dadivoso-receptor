@@ -20,3 +20,11 @@ Se regeneran, desde `web/`, con `node guiones/sonidos.mjs` (necesita `ffmpeg` en
 Para cambiar un sonido por otro basta reemplazar el `.mp3` con el mismo nombre: el código no depende de cómo se hizo.
 
 Creado el 2026-12-18.
+
+## Música de fondo
+
+`musica.mp3` es «Band Felicidad - Uplifting Latin Mexican Music Loop», de Sonican, descargada de Pixabay el 2026-12-28
+(`https://pixabay.com/music/folk-band-felicidad-uplifting-latin-mexican-music-loop-432662/`) bajo la Pixabay Content
+License (`https://pixabay.com/service/license-summary/`): uso gratuito y comercial, sin atribución obligatoria, con
+modificaciones; no se puede distribuir suelta, sin trabajo propio encima. Aquí va con el volumen igualado a -21 LUFS y a
+96 kbps, como fondo del juego. El original está en `_avance/Dadivoso-f1/musica/band-felicidad.mp3`.
